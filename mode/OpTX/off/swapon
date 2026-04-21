@@ -1,0 +1,3 @@
+#!/system/bin/sh
+
+swapon -d -p 0 /data/swapfile.img

@@ -1,0 +1,16 @@
+moddir=/data/adb/modules
+detect=false
+listmod="injector|Pulsar_Engine|AGNi_Game_Unlock_CODm|Pubg_extrem|zeetaatweaks|ZTS|gaming|AGNi_Game_Unlock_PUBG|smext|fkm_spectrum_injector|NetworkTweak|lazy|toolbox8|MAGNETAR|MAGNE|FDE|ktweak|lspeed|sqinjector|ZeroLAG|dns_weareravens|nexus|high_perf_dac|flushram|KTSR"
+
+if [ `ls $mod | egrep -q "$listmod"` ] ; then
+detect=true
+
+else
+listmod="feravolt ktweak magnetarapp lsandroid kitana"
+for e in $listmod; do
+[[ "`pm list package $e`" ]] && detect=true && break
+done
+fi
+$detect && echo "
+[!] Conflict detected. Please remove for your own security
+"

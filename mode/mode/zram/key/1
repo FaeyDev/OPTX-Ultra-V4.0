@@ -1,0 +1,11 @@
+#!/system/bin/sh
+clear
+echo -n "Deactivating, wait a minute"
+
+cp /data/adb/modules/OpTX/mode/OpTX/off/zramoff $MODPATH/system/bin/on
+rm -rf /system/bin/on/zramon
+swapoff /dev/block/zram0 > /dev/null 2>&1
+clear
+echo -n "=========================>Ready<==========================";
+sleep 2
+zram

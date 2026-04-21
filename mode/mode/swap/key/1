@@ -1,0 +1,10 @@
+#!/system/bin/sh
+clear
+echo -n "Deactivating, wait a minute"
+swapoff /data/swapfile.img
+cp /data/adb/modules/OpTX/mode/OpTX/off/swapoff $MODPATH/system/bin/on
+rm -rf /system/bin/on/swapon
+clear
+echo -n "=========================>Ready<==========================";
+sleep 2
+swap

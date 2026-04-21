@@ -1,0 +1,41 @@
+clear
+
+path=/data/local/tmp/game_booster.lock
+
+
+disable(){
+
+
+sed -i 's/^1$/0/g' $path
+
+echo "game booster disabled"
+
+}
+
+enable(){
+
+sed -i 's/^0$/1/g' $path
+echo "game booster enabled"
+
+}
+
+
+
+game_booster >/dev/null 2>&1
+
+if [ $? -eq 1 ] ; then 
+
+if `egrep -q "^1$" $path` ; then
+disable
+else
+enable
+
+fi
+
+else
+enable
+fi
+
+sleep 2
+
+help

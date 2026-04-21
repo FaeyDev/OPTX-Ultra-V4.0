@@ -1,0 +1,44 @@
+MODPATH=/data/adb/modules/OpTX
+. $MODPATH/config/VK/VKCONFIG
+. $MODPATH/config/VK/functions.sh
+clear
+echo "
+
+Unsupported Kernel SWAP Enabler:
+ 
+WARNING: THIS CONSUMES YOUR INTERNAL STORAGE SPACE!
+
+--- Select with volume buttons ---
+
+(Volume - Next) × (Volume + Select)
+
+- Enable
+- Disable
+- Create
+- Delete
+- Disable Zram
+- Exit 
+
+"
+OP=("Enable" "Disable" "Create" "Delete" "Disable Zram" "Exit") 
+i=0
+while true; do
+echo -en "\r--------------> "${OP[i]}" <----------------\r"
+if [ $i -gt 5 ] ; then
+i=0
+elif $VKSEL ; then
+break
+else
+((i++))
+fi
+done
+a=4
+while [ $a -gt 1 ] ; do
+echo -en "\r                                                  \r"
+sleep 0.4
+echo -en "\r--------------> "${OP[i]}" <----------------\r"
+((a--))
+sleep 0.4
+done
+echo ""
+. /system/bin/mode/swap/key/$i

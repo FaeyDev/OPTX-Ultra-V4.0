@@ -1,0 +1,10 @@
+#!/system/bin/sh
+clear
+echo -n "Activating, wait a minute"
+swapon -d -p 0 /data/swapfile.img
+cp /data/adb/modules/OpTX/mode/OpTX/off/swapon $MODPATH/system/bin/on
+rm -rf /system/bin/on/swapoff
+clear
+echo -n "=========================>Ready<==========================";
+sleep 2
+swap

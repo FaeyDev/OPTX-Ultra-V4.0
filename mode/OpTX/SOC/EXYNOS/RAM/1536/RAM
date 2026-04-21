@@ -1,0 +1,33 @@
+#!/system/bin/sh
+
+SWAP=/proc/sys/vm/swappiness
+
+echo '130' > $SWAP
+
+if [ "$(cat $SWAP)" == "130" ]; then
+echo '130' > $SWAP
+else
+echo '100' > $SWAP
+fi
+
+echo '4462' > /proc/sys/vm/min_free_kbytes
+echo '6642' > /proc/sys/vm/extra_free_kbytes
+echo '30' > /proc/sys/vm/dirty_ratio
+echo '10' > /proc/sys/vm/dirty_background_ratio
+echo '1000' > /proc/sys/vm/dirty_expire_centisecs
+echo '0' > /proc/sys/vm/dirty_writeback_centisecs
+echo '0' > /proc/sys/vm/compact_unevictable_allowed
+echo '10' > /proc/sys/vm/dirtytime_expire_seconds
+echo '750' > /proc/sys/vm/extfrag_threshold
+echo '0' > /proc/sys/vm/laptop_mode
+echo '1' > /proc/sys/vm/lowmem_reserve_ratio
+echo '200' > /proc/sys/vm/vfs_cache_pressure
+echo '1024' > /proc/sys/vm/user_reserve_kbytes
+echo '1024' > /proc/sys/vm/admin_reserve_kbytes
+echo '20' > /proc/sys/vm/stat_interval
+echo '0' > /proc/sys/vm/page-cluster
+echo '50' > /proc/sys/vm/overcommit_ratio
+echo '0' > /proc/sys/vm/percpu_pagelist_fraction
+echo '1' > /proc/sys/fs/leases-enable
+echo '10' > /proc/sys/fs/lease-break-time
+echo '0' > /proc/sys/fs/dir-notify-enable

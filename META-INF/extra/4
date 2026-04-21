@@ -1,0 +1,16 @@
+
+OP='Enable':'Disable':'Unmodified'
+ui_print "=========================="
+ui_print "-       Efeito Blur      -"
+ui_print "=========================="
+sleep 0.2
+setAL EBl 3
+
+case $AL in
+ 1 ) FCTEXT="Blur Enable"; sed -i '/ro.surface_flinger.supports_background_blur/s/.*/ro.surface_flinger.supports_background_blur=1/' $MODPATH/system.prop;;
+ 2 ) FCTEXT="Blur Disable"; sed -i '/ro.surface_flinger.supports_background_blur/s/.*/ro.surface_flinger.supports_background_blur=0/' $MODPATH/system.prop;;
+ 3 ) FCTEXT="Unmodified"; sed -i '/ro.surface_flinger.supports_background_blur/s/.*//' $MODPATH/system.prop;;
+esac
+ui_print ""
+ui_print "- Mode selected: $FCTEXT "
+ui_print "" 

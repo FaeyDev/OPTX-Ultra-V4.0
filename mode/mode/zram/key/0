@@ -1,0 +1,56 @@
+#!/system/bin/sh
+
+if [ -f /data/swapfile.img ]; then
+clear
+echo "disable zram to create another one"
+sleep 2
+zram
+else
+MODPATH=/data/adb/modules/OpTX
+. $MODPATH/config/VK/VKCONFIG
+. $MODPATH/config/VK/functions.sh
+clear
+echo "
+
+Unsupported Kernel SWAP Enabler: 
+WARNING: THIS CONSUMES YOUR INTERNAL STORAGE SPACE! 
+
+--- Select with volume buttons ---
+
+(Volume - Next) × (Volume + Select) 
+
+- 512 MB
+- 1024 MB
+- 1536 MB 
+- 2048 MB
+- 2560 MB
+- 3072 MB
+- 3584 MB
+- 4096 MB
+- Back 
+
+"
+OP=("512 MB" "1024 MB" "1536 MB" "2048 MB" "2560 MB" "3072 MB" "3584 MB" "4096 MB" "Back")
+i=0
+while true; do
+echo -en "\r--------------> "${OP[i]}" <----------------\r"
+if [ $i -gt 8 ] ; then
+i=0
+elif $VKSEL ; then
+break
+else
+((i++))
+fi
+done
+a=4
+while [ $a -gt 1 ] ; do
+echo -en "\r                                                  \r"
+sleep 0.4
+echo -en "\r--------------> "${OP[i]}" <----------------\r"
+((a--))
+sleep 0.4
+done
+echo ""
+/system/bin/mode/zram/select/$i
+
+fi

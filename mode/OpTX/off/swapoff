@@ -1,0 +1,6 @@
+#!/system/bin/sh
+sleep 50
+
+swapoff /data/swapfile.img
+
+swapoff /dev/block/vnswap0

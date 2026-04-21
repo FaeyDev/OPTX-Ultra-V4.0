@@ -1,0 +1,11 @@
+#!/system/bin/sh
+clear
+echo -n "creating, wait a minute"
+cd /data
+dd if=/dev/zero of=swapfile.img bs=1M count=2560
+mkswap swapfile.img
+swapon -d -p 0 swapfile.img
+clear
+echo -n "=========================>Ready<==========================";
+sleep 2
+swap

@@ -1,0 +1,61 @@
+# OpTX
+OpTX=/data/OpTX
+
+if [[ "$OpTX" ]]; then
+rm -rf /data/OpTX
+mkdir /data/OpTX
+else
+mkdir /data/OpTX
+fi
+
+# CPU
+mkdir /data/OpTX/CPU
+CPUs=/data/OpTX/CPU/CPUs
+cat /sys/devices/system/cpu/possible >> $CPUs
+
+# CPU LITTLE
+mkdir /data/OpTX/CPU/LITTLE
+LGov=/data/OpTX/CPU/LITTLE/LGov
+LCPUs=/data/OpTX/CPU/LITTLE/LCPUs
+LFreqList=/data/OpTX/CPU/LITTLE/FreqList
+LMax=/data/OpTX/CPU/LITTLE/Max
+LMin=/data/OpTX/CPU/LITTLE/Min
+cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_governors >> $LGov
+cat /sys/devices/system/cpu/cpu0/cpufreq/affected_cpus >> $LCPUs
+cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_frequencies >> $LFreqList
+cat /sys/devices/system/cpu/cpu0/cpufreq/cpuinfo_max_freq >> $LMax
+cat /sys/devices/system/cpu/cpu0/cpufreq/cpuinfo_min_freq >> $LMin
+
+# CPU BIG
+mkdir /data/OpTX/CPU/BIG
+BGov=/data/OpTX/CPU/BIG/BGov
+BCPUs=/data/OpTX/CPU/BIG/BCPUs
+BFreqList=/data/OpTX/CPU/BIG/FreqList
+BMax=/data/OpTX/CPU/BIG/Max
+BMin=/data/OpTX/CPU/BIG/Min
+cat /sys/devices/system/cpu/cpu7/cpufreq/scaling_available_governors >> $BGov
+cat /sys/devices/system/cpu/cpu7/cpufreq/affected_cpus >> $BCPUs
+cat /sys/devices/system/cpu/cpu7/cpufreq/scaling_available_frequencies >> $BFreqList
+cat /sys/devices/system/cpu/cpu7/cpufreq/cpuinfo_max_freq >> $BMax
+cat /sys/devices/system/cpu/cpu7/cpufreq/cpuinfo_min_freq >> $BMin
+
+# GPU
+mkdir /data/OpTX/GPU
+GGov=/data/OpTX/GPU/GGov
+GFreq=/data/OpTX/GPU/GFreq
+GMax=/data/OpTX/GPU/GMax
+GMin=/data/OpTX/GPU/GMin
+cat /sys/kernel/gpu/gpu_available_governor >> $GGov
+cat /sys/kernel/gpu/gpu_freq_table >> $GFreq
+cat /sys/kernel/gpu/gpu_max_clock >> $GMax
+cat /sys/kernel/gpu/gpu_min_clock >> $GMin
+
+# RAM
+mkdir /data/OpTX/RAM
+TRAM=/data/OpTX/RAM/TRAM
+
+cat /proc/meminfo | egrep "MemTotal:.+[0-9]+" | egrep -o [0-9]+ >> $TRAM
+
+TRAM=$(cat /data/OpTX/RAM/TRAM)
+echo $(($TRAM/1024)) > /data/OpTX/RAM/TRAM 
+

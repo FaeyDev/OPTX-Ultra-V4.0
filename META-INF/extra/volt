@@ -1,0 +1,32 @@
+if [ "$(getprop ro.boot.hardware)" == "exynos7885" ]; then
+ 
+cp -af $TMPDIR/mode/1/GPU/volt $MODPATH/system/bin
+rm -rf $TMPDIR/mode/1/GPU/volt
+cp -af $TMPDIR/mode/1/GPU $MODPATH/system/bin
+
+    fi
+
+if [ "$(getprop ro.boot.hardware)" == "exynos7884" ]; then
+
+cp -af $TMPDIR/mode/1/GPU/volt $MODPATH/system/bin
+rm -rf $TMPDIR/mode/1/GPU/volt
+cp -af $TMPDIR/mode/1/GPU $MODPATH/system/bin 
+
+    fi
+
+if [ "$(getprop ro.boot.hardware)" == "exynos7884B" ]; then
+ 
+cp -af $TMPDIR/mode/1/GPU/volt $MODPATH/system/bin
+rm -rf $TMPDIR/mode/1/GPU/volt
+cp -af $TMPDIR/mode/1/GPU $MODPATH/system/bin
+
+    fi
+
+if [ "$(getprop ro.boot.hardware)" == "exynos7904" ]; then
+
+cp -af $TMPDIR/mode/1/GPU/volt $MODPATH/system/bin
+rm -rf $TMPDIR/mode/1/GPU/volt
+cp -af $TMPDIR/mode/1/GPU $MODPATH/system/bin
+
+    fi
+

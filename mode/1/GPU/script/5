@@ -1,0 +1,9 @@
+#!/system/bin/sh
+clear
+rm -rf /system/bin/optx/optx1
+rm -rf /system/bin/GPU/volt
+cp /system/bin/GPU/volts/5/optx1 $MODPATH/system/bin/optx
+clear
+echo -n "=========================>Ready<==========================";
+sleep 2
+volt

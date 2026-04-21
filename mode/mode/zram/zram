@@ -1,0 +1,42 @@
+MODPATH=/data/adb/modules/OpTX
+. $MODPATH/config/VK/VKCONFIG
+. $MODPATH/config/VK/functions.sh
+clear
+echo "
+
+Zram Activator Menu:
+ 
+WARNING: THIS CONSUMES YOUR RAM MEMORY!
+
+--- Select with volume buttons ---
+
+(Volume - Next) × (Volume + Select)
+
+- Enable
+- Disable
+- Disable Swap
+- Exit 
+
+"
+OP=("Enable" "Disable" "Disable Swap" "Exit") 
+i=0
+while true; do
+echo -en "\r--------------> "${OP[i]}" <----------------\r"
+if [ $i -gt 3 ] ; then
+i=0
+elif $VKSEL ; then
+break
+else
+((i++))
+fi
+done
+a=4
+while [ $a -gt 1 ] ; do
+echo -en "\r                                                  \r"
+sleep 0.4
+echo -en "\r--------------> "${OP[i]}" <----------------\r"
+((a--))
+sleep 0.4
+done
+echo ""
+. /system/bin/mode/zram/key/$i

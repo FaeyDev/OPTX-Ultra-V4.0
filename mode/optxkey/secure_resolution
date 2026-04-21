@@ -1,0 +1,5 @@
+#!/system/bin/sh
+sleep 10
+
+wm size reset
+wm density reset

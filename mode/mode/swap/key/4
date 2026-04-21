@@ -1,0 +1,15 @@
+#!/system/bin/sh
+clear
+echo -n "Deactivating, wait a minute"
+cp /data/adb/modules/OpTX/mode/OpTX/off/zramoff $MODPATH/system/bin/on
+rm -rf /system/bin/on/zramon
+
+# Zram
+swapoff /dev/block/zram0 > /dev/null 2>&1
+echo '1' > /sys/block/zram0/reset
+echo '0' > /sys/block/zram0/disksize
+
+clear
+echo -n "=========================>Ready<==========================";
+sleep 2
+swap

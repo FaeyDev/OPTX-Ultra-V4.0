@@ -1,0 +1,42 @@
+PRY=/data/adb/modules_update/OpTX/config/test
+PRO=/data/adb/modules_update/OpTX/config/processor
+PRF=/data/adb/modules_update/OpTX/config/test/test
+QCOM=/data/adb/modules_update/OpTX/config/test/qcom
+EXY=/data/adb/modules_update/OpTX/config/test/exynos
+MTK=/data/adb/modules_update/OpTX/config/test/mediatek
+
+if [[ "$PRY" ]]; then
+rm -rf $PRY
+mkdir $PRY
+else
+mkdir $PRY
+fi
+
+if [[ "$PRO" ]]; then
+rm -rf $PRO
+fi
+
+getprop ro.boot.hardware >> $PRF
+
+awk -F 'exynos' '{print $1 FS " "}' $PRF >> $EXY
+awk -F 'qcom' '{print $1 FS " "}' $PRF >> $QCOM
+awk -F 'mt' '{print $1 FS " "}' $PRF >> $MTK
+
+if [ "$(cat $EXY)" == "exynos " ]; then
+rm -rf $PRY
+echo 'exynos' >> $PRO
+else
+
+if [ "$(cat $QCOM)" == "qcom " ]; then
+rm -rf $PRY
+echo 'snapdragon' >> $PRO
+else
+
+if [ "$(cat $MTK)" == "mt " ]; then
+rm -rf $PRY
+echo 'mediatek' >> $PRO
+else
+echo 'unsupported' >> $PRO
+fi
+ fi
+  fi

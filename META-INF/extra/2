@@ -1,0 +1,16 @@
+OP='Enable for A10':'Enable for A20-A50':'Unmodified'
+
+ui_print "==========================="
+ui_print "-    Boost Fast Charge    -"
+ui_print "==========================="
+sleep 0.2
+setAL BFC 3
+
+case $AL in
+ 1 ) FCTEXTAD6="Boost Fast Charge Enable"; cp -af $TMPDIR/mode/optxkey/Fast_Charge_A10 $MODPATH/system/bin/optxkey;;
+ 2 ) FCTEXTAD6="Boost Fast Charge Enable"; cp -af $TMPDIR/mode/optxkey/Fast_Charge_A20-A50 $MODPATH/system/bin/optxkey;;
+ 3 ) FCTEXTAD6="Unmodified"; ;;
+esac
+ui_print ""
+ui_print "- Mode selected: $FCTEXTAD6"
+ui_print ""

@@ -1,0 +1,58 @@
+MODPATH=/data/adb/modules/OpTX
+. $MODPATH/config/VK/VKCONFIG
+. $MODPATH/config/VK/functions.sh
+clear
+echo "
+Info:
+"
+echo "Processor:"
+getprop ro.boot.hardware
+echo " "
+echo "ROM:"
+getprop ro.build.display.id
+echo "
+Commands of the OpTX:
+
+--- Select with volume buttons ---
+
+(Volume - Next) × (Volume + Select)
+
+- gaming
+- performance
+- balanceado
+- bateria
+- mem boost
+- game boost
+- net boost
+- touch x
+- dns cloud flare
+- dns google public
+- HDR on (Cell will reboot)
+- HDR off (Cell will reboot)
+- reduce resolution: 480p
+- reset resolution
+- Exit
+
+"
+OP=("gaming" "performance" "balanceado" "bateria" "mem boost" "game boost" "net boost" "touch x" "dns cloud flare" "dns google public" "HDR on" "HDR off" "reduce resolution" "reset resolution" "Exit")
+i=0
+while true; do
+echo -en "\r--------------> "${OP[i]}" <----------------\r"
+if [ $i -gt 14 ] ; then
+i=0
+elif $VKSEL ; then
+break
+else
+((i++))
+fi
+done
+a=4
+while [ $a -gt 1 ] ; do
+echo -en "\r                                                  \r"
+sleep 0.4
+echo -en "\r--------------> "${OP[i]}" <----------------\r"
+((a--))
+sleep 0.4
+done
+echo ""
+. /system/bin/keys/$i

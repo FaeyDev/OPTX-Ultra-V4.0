@@ -1,0 +1,342 @@
+#!/system/bin/sh
+sleep 20
+
+DIR=/data/adb/modules/OpTX
+
+arr=($(cat /data/OpTX/CPU/BIG/BCPUs))
+
+bmin=0 bmax=0
+
+for i in ${arr[@]}; do
+    (( $i > bmax || bmax == 0)) && bmax=$i
+    (( $i < bmin || bmin == 0)) && bmin=$i
+done
+
+echo "bmin=$bmin
+bmax=$bmax"
+
+arr=($(cat /data/OpTX/CPU/LITTLE/LCPUs))
+
+lmin=0 lmax=0
+
+for i in ${arr[@]}; do
+    (( $i > lmax || lmax == 0)) && lmax=$i
+    (( $i < lmin || lmin == 0)) && lmin=$i
+done
+
+echo "lmin=$lmin
+lmax=$lmax"
+
+# CPU
+CPU=/data/OpTX/CPU
+
+# CPU BIG
+
+# BIG GOV
+
+if [ "$(grep -F 'interactive' $CPU/BIG/BGov )" != "interactive" ] ; then
+chmod 644 /sys/devices/system/cpu/cpu$bmax/cpufreq/scaling_governor
+echo 'interactive' > /sys/devices/system/cpu/cpu$bmax/cpufreq/scaling_governor
+chmod 444 /sys/devices/system/cpu/cpu$bmax/cpufreq/scaling_governor
+else
+if [ "$(grep -F 'schedutil' $CPU/BIG/BGov )" != "schedutil" ] ; then
+chmod 644 /sys/devices/system/cpu/cpu$bmax/cpufreq/scaling_governor
+echo 'schedutil' > /sys/devices/system/cpu/cpu$bmax/cpufreq/scaling_governor
+chmod 444 /sys/devices/system/cpu/cpu$bmax/cpufreq/scaling_governor
+else
+if [ "$(grep -F 'ondemand' $CPU/BIG/BGov )" != "ondemand" ] ; then
+chmod 644 /sys/devices/system/cpu/cpu$bmax/cpufreq/scaling_governor
+echo 'ondemand' > /sys/devices/system/cpu/cpu$bmax/cpufreq/scaling_governor
+chmod 444 /sys/devices/system/cpu/cpu$bmax/cpufreq/scaling_governor
+fi
+ fi
+  fi
+
+# CPU freq max limit
+BIG=/sys/devices/system/cpu/cpu6/cpufreq/scaling_max_freq
+
+chmod 644 $BIG
+
+echo '2288000' > $BIG
+
+if [ "$(cat $BIG)" == "2288000" ]; then
+echo '2288000' > $BIG
+else
+echo '2184000' > $BIG
+if [ "$(cat $BIG)" == "2184000" ]; then
+echo '2184000' > $BIG
+else
+echo '1560000' > $BIG
+fi
+    fi
+
+chmod 444 $BIG
+
+# above_hispeed_delay
+BIGII=/sys/devices/system/cpu/cpu6/cpufreq/interactive/above_hispeed_delay
+
+chmod 644 $BIGII
+
+if [ "$(cat $BIG)" == "2288000" ]; then
+echo '19000 2288000:79000' > $BIGII
+else
+echo '19000 2184000:79000' > $BIGII
+if [ "$(cat $BIG)" == "2184000" ]; then
+echo '19000 2184000:79000' > $BIGII
+else
+echo '19000 1560000:79000' > $BIGII
+fi
+    fi
+
+# boost
+chmod 644 /sys/devices/system/cpu/cpu6/cpufreq/interactive/boost
+echo '0' > /sys/devices/system/cpu/cpu6/cpufreq/interactive/boost
+
+# boostpulse_duration
+chmod 644 /sys/devices/system/cpu/cpu6/cpufreq/interactive/boostpulse_duration
+echo '40000' > /sys/devices/system/cpu/cpu6/cpufreq/interactive/boostpulse_duration
+
+# go_hispeed_load
+chmod 644 /sys/devices/system/cpu/cpu6/cpufreq/interactive/go_hispeed_load
+echo '89' > /sys/devices/system/cpu/cpu6/cpufreq/interactive/go_hispeed_load
+
+# hispeed_freq
+chmod 644 /sys/devices/system/cpu/cpu6/cpufreq/interactive/hispeed_freq
+echo '1144000' > /sys/devices/system/cpu/cpu6/cpufreq/interactive/hispeed_freq
+
+# io_is_busy
+chmod 644 /sys/devices/system/cpu/cpu6/cpufreq/interactive/io_is_busy
+echo '0' > /sys/devices/system/cpu/cpu6/cpufreq/interactive/io_is_busy
+
+# min_sample_time
+chmod 644 /sys/devices/system/cpu/cpu6/cpufreq/interactive/min_sample_time
+echo '40000' > /sys/devices/system/cpu/cpu6/cpufreq/interactive/min_sample_time
+
+# target_loads
+chmod 644 /sys/devices/system/cpu/cpu6/cpufreq/interactive/target_loads
+echo '80' > /sys/devices/system/cpu/cpu6/cpufreq/interactive/target_loads
+
+# timer_rate
+chmod 644 /sys/devices/system/cpu/cpu6/cpufreq/interactive/timer_rate
+echo '20000' > /sys/devices/system/cpu/cpu6/cpufreq/interactive/timer_rate
+
+# timer_slack
+chmod 644 /sys/devices/system/cpu/cpu6/cpufreq/interactive/timer_slack
+echo '20000' > /sys/devices/system/cpu/cpu6/cpufreq/interactive/timer_slack
+
+# CPU LITTLE
+
+# LITTLE GOV
+
+if [ "$(grep -F 'interactive' $CPU/LITTLE/LGov )" != "interactive" ] ; then
+chmod 644 /sys/devices/system/cpu/cpu$lmin/cpufreq/scaling_governor
+echo 'interactive' > /sys/devices/system/cpu/cpu$lmin/cpufreq/scaling_governor
+chmod 444 /sys/devices/system/cpu/cpu$lmin/cpufreq/scaling_governor
+else
+if [ "$(grep -F 'schedutil' $CPU/LITTLE/LGov )" != "schedutil" ] ; then
+chmod 644 /sys/devices/system/cpu/cpu$lmin/cpufreq/scaling_governor
+echo 'schedutil' > /sys/devices/system/cpu/cpu$lmin/cpufreq/scaling_governor
+chmod 444 /sys/devices/system/cpu/cpu$lmin/cpufreq/scaling_governor
+else
+if [ "$(grep -F 'ondemand' $CPU/LITTLE/LGov )" != "ondemand" ] ; then
+chmod 644 /sys/devices/system/cpu/cpu$lmin/cpufreq/scaling_governor
+echo 'ondemand' > /sys/devices/system/cpu/cpu$lmin/cpufreq/scaling_governor
+chmod 444 /sys/devices/system/cpu/cpu$lmin/cpufreq/scaling_governor
+fi
+ fi
+  fi
+
+# CPU freq max limit
+LITTLE=/sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq
+
+chmod 644 $LITTLE
+
+echo '1794000' > $LITTLE
+
+if [ "$(cat $LITTLE)" == "1794000" ]; then
+echo '1794000' > $LITTLE
+else
+echo '1690000' > $LITTLE
+if [ "$(cat $LITTLE)" == "1690000" ]; then
+echo '1690000' > $LITTLE
+else
+echo '1352000' > $LITTLE
+fi
+    fi
+
+chmod 444 $LITTLE
+
+# above_hispeed_delay
+LITTLEII=/sys/devices/system/cpu/cpu0/cpufreq/interactive/above_hispeed_delay
+
+chmod 644 $LITTLEII
+
+if [ "$(cat $LITTLE)" == "1794000" ]; then
+echo '19000 1794000:79000' > $LITTLEII
+else
+echo '19000 1690000:79000' > $LITTLEII
+if [ "$(cat $LITTLE)" == "1690000" ]; then
+echo '19000 1690000:79000' > $LITTLEII
+else
+echo '19000 1352000:79000' > $LITTLEII
+fi
+    fi
+
+# boostpulse_duration
+chmod 644 /sys/devices/system/cpu/cpu0/cpufreq/interactive/boostpulse_duration
+echo '40000' > /sys/devices/system/cpu/cpu0/cpufreq/interactive/boostpulse_duration
+
+# go_hispeed_load
+chmod 644 /sys/devices/system/cpu/cpu0/cpufreq/interactive/go_hispeed_load
+echo '89' > /sys/devices/system/cpu/cpu0/cpufreq/interactive/go_hispeed_load
+
+# hispeed_freq
+chmod 644 /sys/devices/system/cpu/cpu0/cpufreq/interactive/hispeed_freq
+echo '1144000' > /sys/devices/system/cpu/cpu0/cpufreq/interactive/hispeed_freq
+
+# io_is_busy
+chmod 644 /sys/devices/system/cpu/cpu0/cpufreq/interactive/io_is_busy
+echo '0' > /sys/devices/system/cpu/cpu0/cpufreq/interactive/io_is_busy
+
+# min_sample_time
+chmod 644 /sys/devices/system/cpu/cpu0/cpufreq/interactive/min_sample_time
+echo '40000' > /sys/devices/system/cpu/cpu0/cpufreq/interactive/min_sample_time
+
+# target_loads
+chmod 644 /sys/devices/system/cpu/cpu0/cpufreq/interactive/target_loads
+echo '80' > /sys/devices/system/cpu/cpu0/cpufreq/interactive/target_loads
+
+# timer_rate
+chmod 644 /sys/devices/system/cpu/cpu0/cpufreq/interactive/timer_rate
+echo '20000' > /sys/devices/system/cpu/cpu0/cpufreq/interactive/timer_rate
+
+# timer_slack
+chmod 644 /sys/devices/system/cpu/cpu0/cpufreq/interactive/timer_slack
+echo '20000' > /sys/devices/system/cpu/cpu0/cpufreq/interactive/timer_slack
+
+# CPU Power efficient
+chmod 644 /sys/module/workqueue/parameters/power_efficient
+echo 'Y' > /sys/module/workqueue/parameters/power_efficient
+
+# CPU HOTPLUG
+echo '1' > /sys/power/cpuhotplug/enabled
+
+# HMP
+echo '524' > /sys/kernel/hmp/up_threshold
+echo '312' > /sys/kernel/hmp/down_threshold
+echo '0' > /sys/kernel/hmp/aggressive_up_migration
+echo '1' > /sys/kernel/hmp/active_down_migration
+echo '0' > /sys/kernel/hmp/packing_enable
+
+# CPU BOOST test
+echo '3' > /sys/class/input_booster/level
+
+# GPU
+GPU=/sys/kernel/gpu
+
+GPU=/sys/kernel/gpu
+
+chmod -R 644 $GPU
+
+echo '1200000' > $GPU/gpu_max_clock
+
+if [ "$(cat $GPU/gpu_max_clock)" == "1200000" ]; then
+echo '1200000' > $GPU/gpu_max_clock
+echo '343000' > $GPU/gpu_min_clock
+echo '1200000' > /sys/devices/platform/11500000.mali/highspeed_clock
+else
+echo '676000' > $GPU/gpu_max_clock
+echo '343000' > $GPU/gpu_min_clock
+echo '676000' > /sys/devices/platform/11500000.mali/highspeed_clock
+    fi
+
+echo '75' > /sys/devices/platform/11500000.mali/highspeed_load
+echo '0' > /sys/devices/platform/11500000.mali/tmu
+echo 'coarse_demand' > /sys/devices/platform/11500000.mali/power_policy
+
+# BATERIA
+echo '0' > /sys/class/sec/switch/afc_disable
+
+# I/O
+echo 'cfq' > /sys/block/mmcblk0/queue/scheduler
+echo '0' > /sys/block/mmcblk0/queue/iostats
+echo '0' > /sys/block/mmcblk0/queue/add_random
+echo '2' > /sys/block/mmcblk0/queue/nomerges
+echo '4' > /sys/block/mmcblk0/queue/nr_requests
+echo '1' > /sys/block/mmcblk0/queue/rq_affinity
+
+echo '2' > /sys/block/mmcblk0/queue/iosched/quantum
+echo '124' > /sys/block/mmcblk0/queue/iosched/fifo_expire_async
+
+echo 'cfq' > /sys/block/mmcblk1/queue/scheduler
+echo '0' > /sys/block/mmcblk1/queue/iostats
+echo '0' > /sys/block/mmcblk1/queue/add_random
+echo '2' > /sys/block/mmcblk1/queue/nomerges
+echo '4' > /sys/block/mmcblk1/queue/nr_requests
+echo '1' > /sys/block/mmcblk1/queue/rq_affinity
+
+echo '2' > /sys/block/mmcblk1/queue/iosched/quantum
+echo '124' > /sys/block/mmcblk1/queue/iosched/fifo_expire_async
+
+# UKSM KSM
+echo '0' > /sys/kernel/mm/uksm/run
+echo '0' > /sys/kernel/mm/ksm/run
+
+# LMK
+chmod 666 /sys/module/lowmemorykiller/parameters/minfree
+chown root /sys/module/lowmemorykiller/parameters/minfree
+echo '256,7680,21760,21760,21760,21760' > /sys/module/lowmemorykiller/parameters/minfree
+echo '0,1,2,4,8,16' > /sys/module/lowmemorykiller/parameters/adj
+
+# WAKELOCK
+echo 'N' > /sys/module/wakeup/parameters/enable_wlan_wake_wl
+echo 'N' > /sys/module/wakeup/parameters/enable_bluedroid_timer_wl
+
+# MEMORIA
+TRAM=$(cat /data/OpTX/RAM/TRAM)
+
+if [ "$TRAM " -ge "4096" ]; then
+cp -af $DIR/mode/OpTX/SOC/EXYNOS/RAM/4096/RAM $MODPATH/system/bin/SOC/RAM
+else
+if [ "$TRAM " -ge "3584" ]; then
+cp -af $DIR/mode/OpTX/SOC/EXYNOS/RAM/3584/RAM $MODPATH/system/bin/SOC/RAM
+else
+if [ "$TRAM " -ge "3072" ]; then
+cp -af $DIR/mode/OpTX/SOC/EXYNOS/RAM/3072/RAM $MODPATH/system/bin/SOC/RAM
+else
+if [ "$TRAM " -ge "2560" ]; then
+cp -af $DIR/mode/OpTX/SOC/EXYNOS/RAM/2560/RAM $MODPATH/system/bin/SOC/RAM
+else
+if [ "$TRAM " -ge "2048" ]; then
+cp -af $DIR/mode/OpTX/SOC/EXYNOS/RAM/2048/RAM $MODPATH/system/bin/SOC/RAM
+else
+if [ "$TRAM " -ge "1536" ]; then
+cp -af $DIR/mode/OpTX/SOC/EXYNOS/RAM/1536/RAM $MODPATH/system/bin/SOC/RAM
+else
+if [ "$TRAM " -ge "1024" ]; then
+cp -af $DIR/mode/OpTX/SOC/EXYNOS/RAM/1024/RAM $MODPATH/system/bin/SOC/RAM
+else
+if [ "$TRAM " -ge "512" ]; then
+cp -af $DIR/mode/OpTX/SOC/EXYNOS/RAM/512/RAM $MODPATH/system/bin/SOC/RAM 
+fi
+ fi
+  fi
+   fi
+    fi
+     fi
+      fi
+       fi
+
+# ENTROPIA
+ENTR=/proc/sys/kernel/random
+
+if [ -f $ENTR/read_wakeup_threshold ]; then
+echo 64 > $ENTR/read_wakeup_threshold
+fi
+
+if [ -f $ENTR/write_wakeup_threshold ]; then
+echo 896 > $ENTR/write_wakeup_threshold
+fi
+
+# DIVERSOS
+sysctl -w net.ipv4.tcp_congestion_control=westwood

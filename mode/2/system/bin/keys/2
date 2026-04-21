@@ -1,0 +1,11 @@
+#!/system/bin/sh
+clear
+sleep 1
+
+# Extra
+setprop debug.performance.tuning 1
+
+
+echo -n "=========================>Ready<==========================";
+sleep 2
+help

@@ -1,0 +1,64 @@
+MODPATH=/data/adb/modules/OpTX
+. $MODPATH/config/VK/VKCONFIG
+. $MODPATH/config/VK/functions.sh
+clear
+echo "
+
+GPU Volt Manager: 
+
+USE THIS CAREFULLY, TOO UP THE VOLT CAN CAUSE OVERHEATING
+AND TOO LOW CAN REDUCE YOUR PERFORMANCE 
+
+RESTART YOUR PHONE TO APPLY CONFIG! 
+
+--- Select with volume buttons ---
+
+(Volume - Next) × (Volume + Select)
+
+- + 31.25mV
+- + 25.0mV
+- + 18.75mV
+- + 12.5mV
+- + 6.25mV
+-  0.0mV
+- - 6.25mV
+- - 12.5mV
+- - 18.75mV
+- - 25.0mV
+- - 31.25mV
+- - 37.5mV
+- - 43.75mV
+- - 50.0mV
+- - 56.25mV
+- - 62.5mV
+- - 68.75mV
+- - 75.0mV
+- - 81.25mV
+- - 87.5mV
+- - 93.75mV
+- - 100.0mV
+- Exit
+
+"
+OP=("+ 31.25mV" "+ 25.0mV" "+ 18.75mV" "+ 12.5mV" "+ 6.25mV" "0.0mV" "- 6.25mV" "- 12.5mV" "- 18.75mV" "- 25.0mV" "- 31.25mV" "- 37.5mV" "- 43.75mV" "- 50.0mV" "- 56.25mV" "- 62.5mV" "- 68.75mV" "- 75.0mV" "- 81.25mV" "- 87.5mV" "- 93.75mV" "- 100.0mV" "Exit")
+i=0
+while true; do
+echo -en "\r--------------> "${OP[i]}" <----------------\r"
+if [ $i -gt 22 ] ; then
+i=0
+elif $VKSEL ; then
+break
+else
+((i++))
+fi
+done
+a=4
+while [ $a -gt 1 ] ; do
+echo -en "\r                                                  \r"
+sleep 0.4
+echo -en "\r--------------> "${OP[i]}" <----------------\r"
+((a--))
+sleep 0.4
+done
+echo ""
+/system/bin/GPU/script/$i

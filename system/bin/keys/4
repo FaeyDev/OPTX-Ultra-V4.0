@@ -1,0 +1,25 @@
+#!/system/bin/sh
+
+clear
+echo
+sleep 2
+echo ""
+free | awk '/Mem/{print "Free memory before boosting : "$4/1024" MB";}'
+echo "";
+echo -n "====> Boosting your Android !! Please wait!!";
+sync;
+echo -n ".";
+sleep 1
+echo "3" > /proc/sys/vm/drop_caches;
+am kill-all
+sleep 1
+echo -n ".";
+echo "";
+echo "====> Clearing all caches"
+sleep 2
+echo ""
+echo "====> Done!!! Your device is now optimized !!";
+echo "";
+free | awk '/Mem/{print "free memory after impulse! : "$4/1024" MB";}'
+sleep 2
+help

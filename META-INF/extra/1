@@ -1,0 +1,18 @@
+
+OP='Enable':'Disable'
+ui_print "==========================="
+ui_print "-    Fix Random Reboot    -"
+ui_print "==========================="
+sleep 0.2
+setAL FxRB 2
+
+case $AL in
+ 1 ) FCTEXTAD6="Fix reboot Enable"; cp -af $TMPDIR/mode/optxkey/FixRandomReboot $MODPATH/system/bin/optxkey;;
+ 2 ) FCTEXTAD6="Fix reboot Disable"; rm -rf $TMPDIR/mode/FiXRandomReboot;;
+esac
+ui_print ""
+ui_print "- Mode selected: $FCTEXTAD6"
+ui_print ""
+
+
+

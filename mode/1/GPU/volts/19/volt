@@ -1,0 +1,662 @@
+#!/system/bin/sh
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+
+sleep 1
+echo '1300000 1018750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1200000 918750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1100000 843750' > /sys/devices/platform/11500000.mali/volt_table
+echo '1001000 768750' > /sys/devices/platform/11500000.mali/volt_table
+echo '845000 675000' > /sys/devices/platform/11500000.mali/volt_table
+echo '676000 593750' > /sys/devices/platform/11500000.mali/volt_table
+echo '545000 562500' > /sys/devices/platform/11500000.mali/volt_table
+echo '450000 525000' > /sys/devices/platform/11500000.mali/volt_table
+echo '343000 512500' > /sys/devices/platform/11500000.mali/volt_table
+

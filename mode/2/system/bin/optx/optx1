@@ -1,0 +1,131 @@
+#!/system/bin/sh
+sleep 20
+
+DIR=/data/adb/modules/OpTX
+
+arr=($(cat /data/OpTX/CPU/BIG/BCPUs))
+
+bmin=0 bmax=0
+
+for i in ${arr[@]}; do
+    (( $i > bmax || bmax == 0)) && bmax=$i
+    (( $i < bmin || bmin == 0)) && bmin=$i
+done
+
+echo "bmin=$bmin
+bmax=$bmax"
+
+arr=($(cat /data/OpTX/CPU/LITTLE/LCPUs))
+
+lmin=0 lmax=0
+
+for i in ${arr[@]}; do
+    (( $i > lmax || lmax == 0)) && lmax=$i
+    (( $i < lmin || lmin == 0)) && lmin=$i
+done
+
+echo "lmin=$lmin
+lmax=$lmax"
+
+# CPU
+CPU=/data/OpTX/CPU
+
+# BIG GOV
+
+if [ "$(grep -F 'interactive' $CPU/BIG/BGov )" != "interactive" ] ; then
+chmod 644 /sys/devices/system/cpu/cpu$bmax/cpufreq/scaling_governor
+echo 'interactive' > /sys/devices/system/cpu/cpu$bmax/cpufreq/scaling_governor
+chmod 444 /sys/devices/system/cpu/cpu$bmax/cpufreq/scaling_governor
+else
+if [ "$(grep -F 'schedutil' $CPU/BIG/BGov )" != "schedutil" ] ; then
+chmod 644 /sys/devices/system/cpu/cpu$bmax/cpufreq/scaling_governor
+echo 'schedutil' > /sys/devices/system/cpu/cpu$bmax/cpufreq/scaling_governor
+chmod 444 /sys/devices/system/cpu/cpu$bmax/cpufreq/scaling_governor
+else
+if [ "$(grep -F 'ondemand' $CPU/BIG/BGov )" != "ondemand" ] ; then
+chmod 644 /sys/devices/system/cpu/cpu$bmax/cpufreq/scaling_governor
+echo 'ondemand' > /sys/devices/system/cpu/cpu$bmax/cpufreq/scaling_governor
+chmod 444 /sys/devices/system/cpu/cpu$bmax/cpufreq/scaling_governor
+fi
+ fi
+  fi
+
+# LITTLE GOV
+
+if [ "$(grep -F 'interactive' $CPU/LITTLE/LGov )" != "interactive" ] ; then
+chmod 644 /sys/devices/system/cpu/cpu$lmin/cpufreq/scaling_governor
+echo 'interactive' > /sys/devices/system/cpu/cpu$lmin/cpufreq/scaling_governor
+chmod 444 /sys/devices/system/cpu/cpu$lmin/cpufreq/scaling_governor
+else
+if [ "$(grep -F 'schedutil' $CPU/LITTLE/LGov )" != "schedutil" ] ; then
+chmod 644 /sys/devices/system/cpu/cpu$lmin/cpufreq/scaling_governor
+echo 'schedutil' > /sys/devices/system/cpu/cpu$lmin/cpufreq/scaling_governor
+chmod 444 /sys/devices/system/cpu/cpu$lmin/cpufreq/scaling_governor
+else
+if [ "$(grep -F 'ondemand' $CPU/LITTLE/LGov )" != "ondemand" ] ; then
+chmod 644 /sys/devices/system/cpu/cpu$lmin/cpufreq/scaling_governor
+echo 'ondemand' > /sys/devices/system/cpu/cpu$lmin/cpufreq/scaling_governor
+chmod 444 /sys/devices/system/cpu/cpu$lmin/cpufreq/scaling_governor
+fi
+ fi
+  fi
+
+# I/O
+echo '0' > /sys/block/sda/queue/iostats
+echo '2' > /sys/block/sda/queue/nomerges
+echo '4' > /sys/block/sda/queue/nr_requests
+echo '128' > /sys/block/sda/queue/read_ahead_kb
+
+echo '0' > /sys/block/mmcblk0/queue/iostats
+echo '2' > /sys/block/mmcblk0/queue/nomerges
+echo '4' > /sys/block/mmcblk0/queue/nr_requests
+echo '128' > /sys/block/mmcblk0/queue/read_ahead_kb
+
+# GPU
+echo '0' > /sys/class/kgsl/kgsl-3d0/throttling
+
+# MEMORIA
+TRAM=$(cat /data/OpTX/RAM/TRAM)
+
+if [ "$TRAM " -ge "4096" ]; then
+cp -af $DIR/mode/OpTX/SOC/QCOM/RAM/4096/RAM $MODPATH/system/bin/SOC/RAM
+else
+if [ "$TRAM " -ge "3584" ]; then
+cp -af $DIR/mode/OpTX/SOC/QCOM/RAM/3584/RAM $MODPATH/system/bin/SOC/RAM
+else
+if [ "$TRAM " -ge "3072" ]; then
+cp -af $DIR/mode/OpTX/SOC/QCOM/RAM/3072/RAM $MODPATH/system/bin/SOC/RAM
+else
+if [ "$TRAM " -ge "2560" ]; then
+cp -af $DIR/mode/OpTX/SOC/QCOM/RAM/2560/RAM $MODPATH/system/bin/SOC/RAM
+else
+if [ "$TRAM " -ge "2048" ]; then
+cp -af $DIR/mode/OpTX/SOC/QCOM/RAM/2048/RAM $MODPATH/system/bin/SOC/RAM
+else
+if [ "$TRAM " -ge "1536" ]; then
+cp -af $DIR/mode/OpTX/SOC/QCOM/RAM/1536/RAM $MODPATH/system/bin/SOC/RAM
+else
+if [ "$TRAM " -ge "1024" ]; then
+cp -af $DIR/mode/OpTX/SOC/QCOM/RAM/1024/RAM $MODPATH/system/bin/SOC/RAM
+else
+if [ "$TRAM " -ge "512" ]; then
+cp -af $DIR/mode/OpTX/SOC/QCOM/RAM/512/RAM $MODPATH/system/bin/SOC/RAM 
+fi
+ fi
+  fi
+   fi
+    fi
+     fi
+      fi
+       fi
+
+# ENTROPIA
+ENTR=/proc/sys/kernel/random
+
+if [ -f $ENTR/read_wakeup_threshold ]; then
+echo 64 > $ENTR/read_wakeup_threshold
+fi
+
+if [ -f $ENTR/write_wakeup_threshold ]; then
+echo 896 > $ENTR/write_wakeup_threshold
+fi

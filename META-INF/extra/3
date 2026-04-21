@@ -1,0 +1,16 @@
+OP='Enable':'Disable'
+
+ui_print "==========================="
+ui_print "-    Force Fast Charge    -"
+ui_print "==========================="
+sleep 0.2
+
+setAL FoFC 2
+
+case $AL in
+ 1 ) FCTEXTAD6="Force Fast Charge Enable"; cp -af $TMPDIR/mode/optxkey/Fast_Charge $MODPATH/system/bin/optxkey;;
+ 2 ) FCTEXTAD6="Force Fast Charge Disable"; ;;
+esac
+ui_print ""
+ui_print "- Mode selected: $FCTEXTAD6"
+ui_print ""

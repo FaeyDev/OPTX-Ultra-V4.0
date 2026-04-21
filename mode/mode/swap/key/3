@@ -1,0 +1,8 @@
+#!/system/bin/sh
+clear
+echo -n "Erasing, wait a minute"
+rm -rf /data/swapfile.img
+clear
+echo -n "=========================>Ready<==========================";
+sleep 2
+swap

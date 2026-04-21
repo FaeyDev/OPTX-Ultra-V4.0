@@ -1,0 +1,30 @@
+ZSW=/system/bin/on
+
+mkdir -p $MODPATH/config/zswap
+cp -af $TMPDIR/mode/swap/swap.sh $TMPDIR/mode/zram $MODPATH/config/zswap/
+
+cp -af $TMPDIR/mode/OpTX/on $MODPATH/system/bin
+cp -af $TMPDIR/mode/0/scripts $MODPATH/system/bin
+cp -af $TMPDIR/mode/mode/swap/swap $MODPATH/system/bin
+cp -af $TMPDIR/mode/mode/zram/zram $MODPATH/system/bin
+cp -af $TMPDIR/mode/mode $MODPATH/system/bin
+cp -af $TMPDIR/mode/mode $MODPATH/system/bin
+cp -af $TMPDIR/mode/optxkey/swap $MODPATH/system/bin/optxkey
+cp -af $TMPDIR/mode/optxkey/off $MODPATH/system/bin/optxkey
+cp -af $TMPDIR/mode/optxkey/secure_resolution $MODPATH/system/bin/optxkey
+
+if [ -f $ZSW/swapon ]; then
+cp -af $MODPATH/mode/OpTX/off/swapon $MODPATH/system/bin/on/
+fi
+
+if [ -f $ZSW/swapoff ]; then
+cp -af $MODPATH/mode/OpTX/off/swapoff $MODPATH/system/bin/on/
+fi
+
+if [ -f $ZSW/zramon ]; then
+cp -af $MODPATH/mode/OpTX/off/zramon $MODPATH/system/bin/on/
+fi
+
+if [ -f $ZSW/zramoff ]; then
+cp -af $MODPATH/mode/OpTX/off/zramoff $MODPATH/system/bin/on/
+fi
